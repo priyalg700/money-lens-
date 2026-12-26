@@ -1,0 +1,174 @@
+/* Basic page settings */
+body {
+  font-family: Arial;
+  background-color: #f2f4f8;
+  color: #222222;
+  margin: 0;
+}
+
+/* Header and menu */
+header {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  margin-left: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+/* Main content */
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+section {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid gray;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #1e3a8a;
+}
+
+/* Feature blocks */
+article {
+  background-color: #e8eefc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-left: 5px solid #1e3a8a;
+}
+
+/* Get Started link */
+section > a {
+  background-color: #1e3a8a;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+}
+
+section > a:hover {
+  background-color: green;
+}
+
+/* Forms */
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  padding: 6px;
+  width: 250px;
+}
+
+input:focus, select:focus {
+  outline: 2px solid blue;
+}
+
+button {
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 12px;
+  transition: background-color 0.5s;
+}
+
+button:hover {
+  background-color: green;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  margin-top: 10px;
+}
+
+td {
+  padding: 8px;
+}
+
+thead td {
+  background-color: #1e3a8a;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #e8eefc;
+}
+
+/* Colours for status messages (JavaScript will use these) */
+.safe {
+  color: green;
+}
+
+.warn {
+  color: orange;
+}
+
+.danger {
+  color: red;
+}
+
+/* Footer */
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  header {
+    display: block;
+  }
+
+  nav ul {
+    display: block;
+  }
+
+  nav li {
+    margin-left: 0;
+    margin-top: 8px;
+  }
+
+  input, select {
+    width: 100%;
+  }
+}
